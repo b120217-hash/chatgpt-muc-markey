@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3eee4">
+<title>城市熊｜慕尼黑超市採購與瑞士自助料理手冊</title>
+<style>
+:root{--bg:#f5f1e8;--paper:#fffdf8;--ink:#37352f;--muted:#777267;--line:#e5ddcf;--green:#526b57;--green2:#e8efe6;--orange:#a66a36;--orange2:#f6eadb;--red:#a24c42}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC",sans-serif}
+header{background:linear-gradient(135deg,#e8e1d3,#f7f2e8);padding:26px 18px 22px;border-bottom:1px solid var(--line)}
+.wrap{max-width:1000px;margin:auto}h1{font-size:clamp(23px,5vw,34px);line-height:1.25;margin:8px 0}h2{font-size:23px;margin:0 0 12px}h3{font-size:18px;margin:18px 0 8px}.eyebrow{color:var(--green);font-weight:700;letter-spacing:.08em;font-size:13px}.sub{color:#625f56;margin:8px 0 0}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.pill{background:#fffaf0;border:1px solid var(--line);border-radius:99px;padding:5px 11px;font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:#fffdf8eF;border-bottom:1px solid var(--line);backdrop-filter:blur(10px);padding:9px 12px}
+.navinner{max-width:1000px;margin:auto;display:flex;gap:7px;overflow:auto}.navinner button{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;color:var(--ink);font-size:14px}.navinner button.active{background:var(--green);color:white;border-color:var(--green)}
+main{max-width:1000px;margin:22px auto;padding:0 14px 40px}.panel{display:none}.panel.active{display:block}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:17px;margin:13px 0;box-shadow:0 3px 12px #5b4d3210}
+.note{border-left:4px solid var(--orange);background:var(--orange2);padding:11px 13px;border-radius:8px;margin:12px 0}.good{border-left-color:var(--green);background:var(--green2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.mini{background:#faf7f0;border:1px solid var(--line);border-radius:12px;padding:13px}.mini b{display:block;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid var(--line)}th{color:var(--green);background:#f5f2e9}td small{color:var(--muted)}
+.checkrow{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)}input[type=checkbox]{width:19px;height:19px;margin-top:3px;accent-color:var(--green);flex:none}.done{color:#8b887f;text-decoration:line-through}
+.tag{display:inline-block;background:var(--green2);color:#36543c;padding:2px 8px;border-radius:99px;font-size:12px;margin:2px}.warn{background:#f8e9e6;color:#8c3f36}.muted{color:var(--muted);font-size:13px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.btn{border:0;border-radius:10px;padding:10px 14px;background:var(--green);color:#fff;font-size:14px}.btn.alt{background:#e9e2d6;color:var(--ink)}.btn.danger{background:#9c5146}
+input[type=text]{padding:8px;border:1px solid var(--line);border-radius:8px;max-width:100%}
+.day{border:1px solid var(--line);border-radius:13px;padding:13px;margin:10px 0;background:#fffefa}.dayhead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:700;color:var(--green)}
+footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}
+a{color:#46644c} .toplink{display:block;text-align:center;margin:25px auto 0;padding:12px;border-radius:12px;background:#e8e1d3;color:#3c463d;text-decoration:none;font-weight:700}
+@media(max-width:600px){main{padding:0 10px 30px}.card{padding:14px}table{display:block;overflow-x:auto;white-space:normal}th,td{min-width:100px}}
+@media print{nav,.actions,.toplink{display:none!important}.panel{display:block!important;break-inside:avoid}.card{box-shadow:none;break-inside:avoid}body{background:white}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<div class="eyebrow">TRAVEL PANTRY · 2027 WINTER EDITION</div>
+<h1>慕尼黑超市採購 × 瑞士自助料理手冊</h1>
+<div class="sub">德國・瑞士・義大利｜六位成人｜2027.01.27—02.15</div>
+<div class="pills"><span class="pill">6人份</span><span class="pill">8天早餐</span><span class="pill">4天高山午餐</span><span class="pill">4天熱晚餐</span><span class="pill">少牛肉・東方口味</span></div>
+</div></header>
+<nav><div class="navinner" id="nav">
+<button class="active" data-tab="home">主選單</button><button data-tab="stores">① 超市建議</button><button data-tab="shopping">② 採購清單</button><button data-tab="storage">③ 保存管理</button><button data-tab="meals">④ 餐點做法</button><button data-tab="packing">⑤ 行李與工具</button>
+</div></nav>
+<main>
+<section class="panel active" id="home">
+<div class="card">
+<h2>採購策略｜先買乾貨，瑞士再買鮮食</h2>
+<p>慕尼黑採購日為 <b>1/28～1/30</b>。1/31搭火車進入瑞士，之後在琉森及因特拉肯住宿。建議在德國買「不怕放、重量較輕、瑞士價格可能較高」的乾貨；乳品、肉品、蛋、麵包與大部分蔬果改在瑞士當地分批買。</p>
+<div class="grid">
+<div class="mini"><b>早餐｜1/31～2/7</b>8天×6人＝48份。慕尼黑飯店1/28～1/30含早餐，不列入採購。</div>
+<div class="mini"><b>高山午餐｜4天</b>2/1瑞吉山／Stoos、2/3鐵力士山、2/5少女峰、2/6 First。每次6份，早上製作裝保溫罐。</div>
+<div class="mini"><b>熱晚餐｜4天</b>暫排2/4～2/7因特拉肯住宿期間，每晚6人份。需先確認公寓有可用廚房、鍋具及冰箱。</div>
+</div>
+<div class="note"><b>重要假設：</b>行程表顯示琉森住宿 Waldstaetterhof 不含早餐，但未提供廚房設備；因特拉肯為公寓住宿。故本版將四頓自煮晚餐排在2/4～2/7。若琉森飯店也能煮食，或因特拉肯公寓沒有廚房，需調整晚餐日期與食材。</div>
+</div>
+<div class="card">
+<h2>採購分批時間表</h2>
+<div class="day"><div class="dayhead"><span>1/28（四）｜乾貨主採購</span><span class="tag">ALDI / Lidl</span></div>買燕麥、米、麵、咖哩塊、調味料、罐頭、堅果、果乾、茶包、密封零食、夾鏈袋。只買可常溫保存且包裝完整的品項。</div>
+<div class="day"><div class="dayhead"><span>1/29（五）｜補齊耐放食材</span><span class="tag">Lidl / ALDI</span></div>確認份量、補買未買到的乾貨；不買需冷藏肉品、鮮奶、優格或大量蔬果。</div>
+<div class="day"><div class="dayhead"><span>1/30（六）｜最後確認</span><span class="tag">近車站或飯店附近</span></div>只補漏項與當天可食用的小點心。避免採購大量鮮食，隔天需搭跨國火車。</div>
+<div class="day"><div class="dayhead"><span>1/31～2/7｜瑞士分批買鮮食</span><span class="tag">Migros / Coop / Lidl / Aldi</span></div>每2～3天買一次麵包、蛋、優格、乳酪、蔬菜、水果；肉類當天或前一晚購買並冷藏。</div>
+</div>
+<div class="card">
+<h2>六人份量與購物完成度</h2>
+<p>已勾選項目會自動保存在這台裝置的瀏覽器。可匯出備份，同行者各自使用時請匯出後傳送備份檔。</p>
+<div id="progress" style="font-size:26px;font-weight:700;color:var(--green)">0%</div><div style="height:9px;background:#eee8dc;border-radius:20px;overflow:hidden"><div id="bar" style="height:100%;width:0;background:var(--green)"></div></div>
+<div class="actions"><button class="btn" onclick="exportData()">匯出勾選備份</button><label class="btn alt" for="importFile">匯入備份</label><input id="importFile" type="file" accept=".json" hidden onchange="importData(event)"><button class="btn alt" onclick="window.print()">列印／存成PDF</button><button class="btn danger" onclick="resetChecks()">清除所有勾選</button></div>
+</div>
+</section>
+
+<section class="panel" id="stores">
+<div class="card"><h2>① 慕尼黑超市建議</h2><p>飯店為 Hampton By Hilton Munich City West。下列為已查到的慕尼黑市區分店，並非全部都在飯店步行範圍內；出發前請用地圖確認當日路線、營業時間及是否有臨時調整。德國一般超市週日多數休息，1/31為週日，請勿把主要採購留到當天。</p>
+<div class="grid">
+<div class="mini"><b>ALDI SÜD｜Rundfunkplatz 4</b><span class="tag">優先買乾貨</span><p>折扣超市，適合米、麵、燕麥、罐頭、堅果、餅乾及自有品牌基本食材。</p><small>地址：Rundfunkpl. 4, 80335 München, Germany</small></div>
+<div class="mini"><b>Lidl｜Dachauer Straße 92</b><span class="tag">乾貨＋水果補充</span><p>折扣超市，可比較麵包、穀物、果乾、罐頭、即食食品及部分新鮮蔬果。</p><small>地址：Dachauer Str. 92, 80335 München, Germany</small></div>
+<div class="mini"><b>Lidl｜Hackerbrücke 4</b><span class="tag">交通順路備選</span><p>靠近長途巴士站一帶，適合行程順路時補貨；不要為了省少量價差特別繞路。</p><small>地址：Hackerbrücke 4, 80335 München, Germany</small></div>
+<div class="mini"><b>EDEKA Krumlovsky</b><span class="tag">品項較齊全</span><p>大型綜合超市，可找亞洲料理需要的蔬菜、調味品、乳品及替代品；通常比折扣超市選擇多。</p><small>地址：Schwanthalerstraße 111, 80339 München, Germany</small></div>
+</div>
+<div class="note good"><b>實際採購建議：</b>以 ALDI＋Lidl 擇一作主採購即可；若缺少特定食材再去 EDEKA。不要為了跑遍四家店增加搬運負擔。</div>
+</div>
+<div class="card"><h3>瑞士當地補貨店</h3>
+<table><thead><tr><th>店家</th><th>適合購買</th><th>使用方式</th></tr></thead><tbody>
+<tr><td><b>ALDI SUISSE / Lidl</b></td><td>麵包、乳品、蛋、蔬果、雞肉、冷凍水餃或簡易食材</td><td>優先比價；分批購買，不囤大量冷藏品。</td></tr>
+<tr><td><b>Migros</b></td><td>生鮮蔬果、乳品、麵包、熟食及日常食材</td><td>選 M-Budget 平價線；確認店內是否有需要的品項。</td></tr>
+<tr><td><b>Coop</b></td><td>生鮮、麵包、乳品、即食餐及替代品</td><td>選 Prix Garantie 平價線；方便時購買即可。</td></tr>
+</tbody></table>
+<p class="muted">瑞士基本食材在各店的最低價可能接近；與其跨店追逐每項最低價，不如選住宿附近的店、購買平價自有品牌。<a href="https://schnaeppchenjaeger.zzd.ch/en/cheapest-supermarket-switzerland" target="_blank" rel="noopener">瑞士超市基本食材比價參考</a>。</p>
+</div>
+<div class="card"><h3>採購地圖與地址</h3><p class="muted">地圖標示本手冊建議的三個慕尼黑採購點；請以飯店地址為起點自行確認交通。</p>
+<iframe title="慕尼黑超市地圖" width="100%" height="330" style="border:0;border-radius:12px" loading="lazy" src="https://www.google.com/maps?q=ALDI+S%C3%9CD+Rundfunkplatz+4+Munich&output=embed"></iframe>
+<p><a href="https://www.google.com/maps/search/?api=1&query=supermarkets+near+Hampton+By+Hilton+Munich+City+West" target="_blank" rel="noopener">開啟飯店附近超市搜尋地圖</a></p></div>
+</section>
+
+<section class="panel" id="shopping">
+<div class="card"><h2>② 預定採購食材種類與份量</h2><p>以下為六人份的「建議總量」，不是要求一次全部在德國買齊。標示「德國買」者以乾貨為主；標示「瑞士買」者於當地分批採購。</p>
+<div class="note">勾選後會同步更新主選單進度。數量可依實際食量調整；如有人食量較大，主食增加約10～15%。</div>
+<h3>Ａ. 慕尼黑購買｜乾貨與耐保存食材</h3><div id="dryList"></div>
+<h3>Ｂ. 瑞士分批購買｜8天早餐</h3><div id="breakfastList"></div>
+<h3>Ｃ. 瑞士分批購買｜4天高山午餐（每次6份）</h3><div id="lunchList"></div>
+<h3>Ｄ. 瑞士分批購買｜4天熱晚餐（每次6份）</h3><div id="dinnerList"></div>
+</div>
+</section>
+
+<section class="panel" id="storage">
+<div class="card"><h2>③ 保存方式、期限與風險管理</h2>
+<div class="note warn"><b>保鮮原則：</b>食品標示的保存期限與保存溫度優先於本表。開封後、切開後或已烹煮食物的期限會縮短，不能只看未開封日期。</div>
+<table><thead><tr><th>食材</th><th>建議保存</th><th>旅行中管理方式</th></tr></thead><tbody>
+<tr><td>乾米、燕麥、乾麵、咖哩塊、調味料</td><td>陰涼乾燥、未開封依包裝日期；開封後密封防潮</td><td>買小包裝；裝入夾鏈袋或原包裝封口，不必冷藏。</td></tr>
+<tr><td>罐頭鮪魚、玉米、豆類</td><td>未開封常溫依標示；開封後轉密封盒冷藏並儘快吃完</td><td>只帶未開封罐頭；開罐後不要連罐放置或留到隔天。</td></tr>
+<tr><td>堅果、果乾、餅乾</td><td>常溫乾燥，依包裝日期；開封後密封</td><td>分裝成六人份小袋，避免大包反覆開封受潮。</td></tr>
+<tr><td>吐司、麵包</td><td>依包裝日期；開封後盡快食用</td><td>瑞士當地每1～2天購買；不建議從慕尼黑帶足8天份。</td></tr>
+<tr><td>優格、鮮奶、乳酪、火腿、雞肉、蛋</td><td>冷藏並依包裝溫度／期限；開封後儘快吃</td><td>在瑞士購買；冷藏品最後才拿，購後立即回住宿冷藏。</td></tr>
+<tr><td>葉菜、番茄、菇類、切水果</td><td>冷藏；洗切後盡快吃</td><td>每2～3天少量購買。葉菜用廚房紙巾吸水、透氣袋保存。</td></tr>
+<tr><td>整顆蘋果、橘子、香蕉</td><td>陰涼通風；依成熟度食用</td><td>每次買6～10份，香蕉避免受壓；蘋果橘子較耐放。</td></tr>
+<tr><td>熟飯、熟肉、剩菜</td><td>盡快降溫，冷藏；建議2～3天內食用</td><td>分裝淺盒快速降溫；不可整鍋長時間放室溫。高山午餐當天製作。</td></tr>
+</tbody></table>
+<h3>冷藏與高山午餐安全</h3>
+<ul><li>冰箱設定以低於5°C較理想，並依包裝標示保存；不要把冰箱塞滿。</li><li>冷藏品購物最後才拿，回住宿後立即冷藏；肉類與即食食物分開放置。</li><li>熟食應充分加熱；德國聯邦風險評估機構建議食物各部位至少70°C、維持2分鐘；保溫熱食需保持至少60°C。</li><li>保溫罐先以沸水預熱，再裝入剛煮好的滾熱食物；午餐當天製作、當天吃完，不留隔夜。</li><li>若無法確保保溫罐持續保溫，改帶常溫未開封食品或購買當地熱食，不要把熟食長時間放在溫度不明的背包內。</li></ul>
+<p class="muted">參考：<a href="https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/correct-cooling-frequently-asked-questions-on-refrigerating-foods-in-private-households/" target="_blank" rel="noopener">德國聯邦風險評估機構：冷藏與食物保存</a>。</p>
+</div>
+<div class="card"><h3>跨境攜帶食物提醒</h3><p>德國屬歐盟，瑞士官方規定旅客從歐盟入境可為個人食用攜帶食品，但仍適用瑞士關稅及特定農產品限額。肉類免稅額為每人每日1公斤；奶油／鮮奶油為每人每日1公斤／公升，超量可能課稅。為避免繁瑣及冷鏈中斷，本清單建議不要把大量肉品、乳品從德國帶進瑞士，改在瑞士買新鮮品。</p><p class="muted">官方規定：<a href="https://www.bazg.admin.ch/en/duty-free-allowances-foodstuffs-alcohol-and-tobacco" target="_blank" rel="noopener">瑞士聯邦海關食品免稅額</a>、<a href="https://www.blv.admin.ch/en/foods-brought-into-the-country-by-travellers" target="_blank" rel="noopener">瑞士食品安全局旅客攜帶食品說明</a>。</p></div>
+</section>
+
+<section class="panel" id="meals">
+<div class="card"><h2>④ 各餐烹調方式與日期</h2><p>早餐以冷食／簡易加熱為主；高山午餐以飯、咖哩、雞肉等較符合東方口味的熱食為主；晚餐安排一鍋到底，減少洗碗與備料時間。</p>
+<div class="day"><div class="dayhead"><span>早餐菜單｜8天×6人</span><span class="tag">48份</span></div>
+<table><tr><th>日期</th><th>內容</th><th>備註</th></tr>
+<tr><td>1/31</td><td>優格燕麥杯＋香蕉＋堅果</td><td>前晚分裝乾料，早上加優格。</td></tr>
+<tr><td>2/1</td><td>吐司＋水煮蛋＋水果</td><td>蛋煮熟冷卻冷藏；當天吃完。</td></tr>
+<tr><td>2/2</td><td>優格燕麥杯＋蘋果</td><td>冷食，不需開火。</td></tr>
+<tr><td>2/3</td><td>起司吐司＋水煮蛋＋橘子</td><td>高山活動日，早餐同時備午餐。</td></tr>
+<tr><td>2/4</td><td>花生醬吐司＋香蕉＋牛奶</td><td>簡單快速，移動日。</td></tr>
+<tr><td>2/5</td><td>優格燕麥杯＋水果</td><td>高山活動日，早餐同時備午餐。</td></tr>
+<tr><td>2/6</td><td>蛋沙拉吐司＋水果</td><td>蛋沙拉需冷藏；不帶上山久放。</td></tr>
+<tr><td>2/7</td><td>起司吐司＋優格＋水果</td><td>用完已開封乳品。</td></tr></table></div>
+<div class="day"><div class="dayhead"><span>高山午餐｜4天×6人</span><span class="tag">保溫罐</span></div>
+<table><tr><th>日期／行程</th><th>建議菜色</th><th>早上製作</th></tr>
+<tr><td>2/1 瑞吉山／Stoos</td><td>香菇雞肉炊飯</td><td>米煮熟；雞肉、香菇、紅蘿蔔炒熟後拌飯，滾熱裝罐。</td></tr>
+<tr><td>2/3 鐵力士山／特呂布湖</td><td>日式雞肉咖哩飯</td><td>咖哩煮濃稠，飯與咖哩分罐；避免湯汁過稀。</td></tr>
+<tr><td>2/5 少女峰</td><td>番茄蛋雞肉燴飯</td><td>番茄、蛋、雞肉完全煮熟，做成較濃稠燴料配飯。</td></tr>
+<tr><td>2/6 First</td><td>玉米雞肉香鬆飯</td><td>雞肉煮熟撕絲，拌玉米與少量醬油／芝麻油；裝罐前食物須夠熱。</td></tr></table>
+<div class="note">高山天氣冷不代表食物自然安全。保溫罐要確認保溫效能；不要帶美乃滋、未冷藏蛋沙拉、生菜肉類三明治上山久放。</div></div>
+<div class="day"><div class="dayhead"><span>熱晚餐｜暫排2/4～2/7，4天×6人</span><span class="tag">公寓廚房</span></div>
+<table><tr><th>日期</th><th>菜色</th><th>烹調方法</th></tr>
+<tr><td>2/4</td><td>雞肉蔬菜烏龍麵</td><td>雞肉切片煮熟，加入高麗菜、紅蘿蔔、菇類與烏龍麵；以醬油、少量味噌調味。</td></tr>
+<tr><td>2/5</td><td>日式雞肉咖哩飯</td><td>雞肉、洋蔥、紅蘿蔔、馬鈴薯煮熟，加入咖哩塊；可多煮一點隔日午餐不建議留作高山餐。</td></tr>
+<tr><td>2/6</td><td>豬肉／雞肉高麗菜水餃＋青菜湯</td><td>水餃煮熟，另煮青菜蛋花湯；如買不到水餃，改蛋炒飯。</td></tr>
+<tr><td>2/7</td><td>鮭魚／雞肉蔬菜炊飯</td><td>用鮭魚罐頭或當地新鮮魚肉、米、菇類與蔬菜煮成一鍋；魚肉務必煮熟。</td></tr></table></div>
+<div class="note good"><b>若公寓沒有廚房：</b>取消四頓自煮晚餐食材，改成超市熟食、麵包起司、即食湯或餐廳；不要買大量生肉及蔬菜造成浪費。</div>
+</div>
+</section>
+
+<section class="panel" id="packing">
+<div class="card"><h2>⑤ 行李空間與料理工具</h2>
+<h3>建議從台灣帶去的輕量工具</h3><div id="gearList"></div>
+<h3>不建議從台灣帶</h3><ul><li>大量米、麵、罐頭、瓶裝醬油：重且占空間，慕尼黑可買。</li><li>大包裝洗碗精、清潔劑、保鮮膜：瑞士當地買小包或使用住宿提供品。</li><li>大量保鮮盒、厚重鍋具、刀具：住宿通常有基本設備，先向房東確認。</li><li>生肉、鮮奶、優格及大量蔬果：不適合長途移動及跨境冷鏈。</li></ul>
+<h3>行李空間分配建議</h3><div class="grid"><div class="mini"><b>乾貨採購</b>控制在1個可折疊購物袋＋1個小收納袋；米、麵不需囤整箱。</div><div class="mini"><b>保溫餐具</b>每家庭1～2個保溫罐即可；六人全帶大型保溫罐會很重。</div><div class="mini"><b>採購袋</b>帶2個可折疊購物袋；德國超市通常需自備購物袋。</div></div>
+</div>
+</section>
+<a class="toplink" href="#top" onclick="showTab('home')">↑ 回到主選單</a>
+</main>
+<footer>城市熊的冬季旅行備餐筆記｜本檔可離線使用（地圖與外部參考連結需網路）</footer>
+<script>
+const items = {
+dry:[
+["白米","2 kg","ALDI／Lidl","4頓午餐＋晚餐主食；如晚餐改麵食可減量"],
+["燕麥片","1.2 kg","ALDI／Lidl","8天早餐約每人25g，部分早餐用吐司替代"],
+["乾麵／義大利麵","1 kg","ALDI／Lidl","備用晚餐或替代烏龍麵"],
+["咖哩塊","2盒（約12人份以上）","ALDI／Lidl／EDEKA","咖哩飯及調味備品"],
+["罐頭玉米","3罐","ALDI／Lidl","雞肉飯、晚餐配菜"],
+["鮪魚罐頭","3罐","ALDI／Lidl","早餐或備用拌飯；開罐即食完"],
+["堅果","500 g","ALDI／Lidl","燕麥杯、登山點心"],
+["果乾／葡萄乾","300 g","ALDI／Lidl","燕麥杯、點心"],
+["花生醬","1罐約350g","ALDI／Lidl","吐司早餐"],
+["果醬","1罐約300g","ALDI／Lidl","吐司早餐"],
+["醬油小瓶","1瓶約150–250ml","EDEKA／亞洲食品區","炒菜、炊飯；優先小瓶"],
+["芝麻油","1小瓶約100ml","EDEKA／亞洲食品區","調味用，不必帶大瓶"],
+["茶包／即溶咖啡","各1小盒","ALDI／Lidl","熱飲；飯店與公寓飲水設備先確認"],
+["餅乾／能量棒","12–18份","ALDI／Lidl","交通日及登山備用點心"]
+],
+breakfast:[
+["吐司／麵包","約4.5–5 kg，分批買","瑞士當地","8天早餐主食；每1–2天買新鮮麵包"],
+["原味優格","3 kg","瑞士當地","燕麥杯；分2–3次買，開封後儘快吃"],
+["UHT牛奶","2–3 L（可選）","瑞士當地","搭燕麥或飲用；依住宿冰箱空間買"],
+["雞蛋","24顆","瑞士當地","水煮蛋、蛋沙拉；每次買一盒，煮熟冷藏"],
+["起司片／乳酪","600–800 g","瑞士當地","吐司搭配；開封冷藏"],
+["火雞／雞肉冷切片","300–400 g（可選）","瑞士當地","少量補充蛋白質；不買大包"],
+["香蕉","12根","瑞士當地","早餐及點心；分批買"],
+["蘋果／橘子","24份","瑞士當地","較耐放水果；分批買"],
+["小黃瓜／番茄","各約1 kg","瑞士當地","早餐配菜；每次買少量"]
+],
+lunch:[
+["雞胸肉／去骨雞腿","1.8–2 kg","瑞士當地","四款午餐蛋白質；分日購買，當天或前晚冷藏"],
+["雞蛋","12顆（可與早餐共用）","瑞士當地","番茄蛋燴飯等；總量請併入早餐雞蛋"],
+["香菇／蘑菇","500–600 g","瑞士當地","炊飯及咖哩；分次購買"],
+["紅蘿蔔","1 kg","瑞士當地","耐放，四餐及晚餐共用"],
+["番茄","800 g–1 kg","瑞士當地","番茄蛋燴飯"],
+["玉米罐頭","2罐（與乾貨清單共用）","慕尼黑購買","玉米雞肉飯"],
+["白米","約1.5 kg（與乾貨清單共用）","慕尼黑購買","四次午餐主食，乾米總量已列2kg"],
+["洋蔥","500–700 g","瑞士當地","咖哩及炊飯"],
+["醬油／咖哩／芝麻油","各少量","慕尼黑購買","與乾貨清單共用"]
+],
+dinner:[
+["雞肉","1.5–1.8 kg（與午餐雞肉分開計）","瑞士當地","烏龍麵、咖哩、炊飯；分次購買"],
+["豬肉片或雞肉片","600–800 g","瑞士當地","水餃餐替代配菜；可省略以降低肉量"],
+["冷凍水餃","約1.5–2 kg","瑞士當地","先確認公寓冷凍庫；無冷凍庫不買"],
+["烏龍麵／麵條","6人份×1餐","瑞士當地","雞肉蔬菜麵"],
+["馬鈴薯","1–1.2 kg","瑞士當地","咖哩用"],
+["高麗菜","1顆中型","瑞士當地","麵食、水餃配菜"],
+["綜合蔬菜／青菜","約2–2.5 kg","瑞士當地","每餐約500g，分批購買"],
+["豆腐","2盒（每盒約300–400g）","瑞士當地","湯品或配菜；開封當餐用完"],
+["鮭魚罐頭或新鮮魚","約400–500 g","瑞士當地","炊飯；選擇性，亦可改雞肉"],
+["雞蛋","6顆（與早餐共用需加購）","瑞士當地","湯品、炒飯；請把早餐24顆之外另加購"]
+]
+};
+function renderList(id,arr,prefix){let el=document.getElementById(id);el.innerHTML=arr.map((a,i)=>{let key=prefix+i;return `<label class="checkrow"><input type="checkbox" data-key="${key}"><span><b>${a[0]}</b>｜${a[1]}<br><small>${a[2]}・${a[3]}</small></span></label>`}).join("")}
+renderList("dryList",items.dry,"dry");renderList("breakfastList",items.breakfast,"bf");renderList("lunchList",items.lunch,"lu");renderList("dinnerList",items.dinner,"di");
+const gear=[["折疊購物袋","2個","可重複使用，德國購物袋通常需自備"],["保溫食物罐","每家庭1～2個，總共2～4個","選寬口、好清洗、保溫效能佳；先在家測試"],["保溫袋／保冷袋","1個小型（選配）","僅供短時間運送冷藏食品，不能取代冰箱"],["小型夾鏈袋","約20個","分裝堅果、果乾、乾料；可重複使用"],["摺疊餐具","6套或共用餐具","確認住宿是否已提供"],["廚房紙巾／濕紙巾","各1小包","抵達瑞士後再補充，不必帶大包"]];
+document.getElementById("gearList").innerHTML=gear.map((a,i)=>`<label class="checkrow"><input type="checkbox" data-key="gear${i}"><span><b>${a[0]}</b>｜${a[1]}<br><small>${a[2]}</small></span></label>`).join("");
+function load(){let saved=JSON.parse(localStorage.getItem("munichSwissShopChecks")||"{}");document.querySelectorAll('input[type=checkbox][data-key]').forEach(c=>{c.checked=!!saved[c.dataset.key];c.addEventListener("change",()=>{saved[c.dataset.key]=c.checked;localStorage.setItem("munichSwissShopChecks",JSON.stringify(saved));updateProgress();c.nextElementSibling.classList.toggle("done",c.checked)});c.nextElementSibling.classList.toggle("done",c.checked)});updateProgress()}
+function updateProgress(){let all=[...document.querySelectorAll('input[type=checkbox][data-key]')],n=all.filter(x=>x.checked).length,p=all.length?Math.round(n/all.length*100):0;document.getElementById("progress").textContent=`${p}%（${n}/${all.length}項）`;document.getElementById("bar").style.width=p+"%"}
+function exportData(){let data=localStorage.getItem("munichSwissShopChecks")||"{}";let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download="慕尼黑瑞士採購勾選備份.json";a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{localStorage.setItem("munichSwissShopChecks",JSON.stringify(JSON.parse(r.result)));location.reload()}catch(err){alert("備份檔格式錯誤，請重新選擇。")}};r.readAsText(f)}
+function resetChecks(){if(confirm("確定清除本機所有採購勾選紀錄？")){localStorage.removeItem("munichSwissShopChecks");location.reload()}}
+function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".navinner button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll(".navinner button").forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.tab)));load();
+</script>
+</body></html>
